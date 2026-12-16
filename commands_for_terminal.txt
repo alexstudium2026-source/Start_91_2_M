@@ -1,0 +1,7 @@
+git remote remove origin #
+
+cd  c:/  #
+
+pip install pytest #
+
+pip install -r requirements.txt #
